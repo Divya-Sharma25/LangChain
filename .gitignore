@@ -1,0 +1,14 @@
+# API Keys
+.env
+*.env
+
+# Virtual Environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
